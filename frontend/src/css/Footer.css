@@ -1,0 +1,41 @@
+.footer {
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 1.5rem 0;
+  text-align: center;
+  margin-top: auto;
+  border-top: 1px solid #333;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.footer-text {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.footer-author {
+  margin: 0.5rem 0 0 0;
+  font-size: 1rem;
+  color: #e50914;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 1rem 0;
+  }
+  
+  .footer-text {
+    font-size: 0.8rem;
+  }
+  
+  .footer-author {
+    font-size: 0.9rem;
+  }
+}

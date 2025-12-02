@@ -1,0 +1,312 @@
+.home {
+    padding: 2rem 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .hero-section {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 0 1rem;
+  }
+  
+  .hero-title {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(45deg, #e50914, #f5f5f5);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+  
+  .hero-subtitle {
+    font-size: 1.2rem;
+    color: #ccc;
+    margin: 0;
+  }
+  
+  .movies-section {
+    padding: 0 1rem;
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+    margin: 2rem 0 1rem 0;
+    color: #ffffff;
+    padding-left: 1rem;
+    border-left: 4px solid #e50914;
+  }
+  
+  .search-form {
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    display: flex;
+    gap: 1rem;
+    padding: 0 1rem;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50px;
+    padding: 0.5rem;
+  }
+  
+  .search-input {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: 50px;
+    background-color: #333;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+  }
+  
+  .search-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #e50914;
+  }
+  
+  .search-button {
+    padding: 0.75rem 1.5rem;
+    background: linear-gradient(45deg, #e50914, #ff4d4d);
+    color: white;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(229, 9, 20, 0.3);
+  }
+  
+  .search-button:hover {
+    background: linear-gradient(45deg, #f40612, #ff6666);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(229, 9, 20, 0.4);
+  }
+  
+  .search-button:active {
+    transform: translateY(0);
+  }
+  
+  
+  .loading, .error-message {
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.2rem;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    margin: 2rem auto;
+    max-width: 600px;
+  }
+  
+  .error-message {
+    background: rgba(229, 9, 20, 0.1);
+    color: #ff6b6b;
+    border: 1px solid rgba(229, 9, 20, 0.3);
+  }
+  
+  @media (max-width: 639px) {
+    .home {
+      padding: 1rem 0;
+    }
+  
+    .search-form {
+      margin-bottom: 1rem;
+    }
+    
+    .hero-title {
+      font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+      font-size: 1rem;
+    }
+  }
+  
+  .movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .search-suggestions {
+    max-width: 700px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 2rem;
+    max-height: 300px;
+    overflow-y: auto;
+  }
+  
+  .suggestions-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .suggestion-item {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background-color 0.2s;
+  }
+  
+  .suggestion-item:last-child {
+    border-bottom: none;
+  }
+  
+  .suggestion-item:hover {
+    background-color: rgba(229, 9, 20, 0.2);
+  }
+  
+  .suggestion-poster {
+    width: 40px;
+    height: 60px;
+    margin-right: 1rem;
+    border-radius: 4px;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+  
+  .suggestion-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .no-poster {
+    width: 100%;
+    height: 100%;
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.6rem;
+    color: #999;
+  }
+  
+  .suggestion-info {
+    flex: 1;
+  }
+  
+  .suggestion-title {
+    font-weight: 500;
+    color: #ffffff;
+    margin-bottom: 0.25rem;
+  }
+  
+  .suggestion-year {
+    font-size: 0.8rem;
+    color: #ccc;
+  }
+  
+  @media (max-width: 768px) {
+    .search-suggestions {
+      margin: 0 1rem 2rem 1rem;
+      max-width: calc(100% - 2rem);
+    }
+    
+    .suggestion-item {
+      padding: 0.5rem;
+    }
+    
+    .suggestion-poster {
+      width: 30px;
+      height: 45px;
+      margin-right: 0.5rem;
+    }
+    
+    .suggestion-title {
+      font-size: 0.9rem;
+    }
+    
+    .suggestion-year {
+      font-size: 0.7rem;
+    }
+  }
+  
+  .categories-section {
+    padding: 0 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .categories-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .category-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 120px;
+  }
+  
+  .category-item:hover {
+    transform: translateY(-5px);
+    background: rgba(229, 9, 20, 0.1);
+    border-color: rgba(229, 9, 20, 0.3);
+  }
+  
+  .category-item.active {
+    background: linear-gradient(45deg, #e50914, #ff4d4d);
+    border-color: #e50914;
+    box-shadow: 0 4px 8px rgba(229, 9, 20, 0.3);
+  }
+  
+  .category-icon {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .category-name {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #ffffff;
+    text-align: center;
+  }
+  
+  .category-item.active .category-name {
+    color: #ffffff;
+  }
+  
+  @media (max-width: 768px) {
+    .categories-container {
+      gap: 0.5rem;
+    }
+    
+    .category-item {
+      min-width: 80px;
+      padding: 0.75rem 0.5rem;
+    }
+    
+    .category-icon {
+      font-size: 1.5rem;
+      margin-bottom: 0.25rem;
+    }
+    
+    .category-name {
+      font-size: 0.75rem;
+    }
+  }
+  
